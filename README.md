@@ -11,7 +11,7 @@ The **Piloterr Huuto Scraper API** lets you extract public data from Huuto as **
 - **Huuto Ad API** — One Huuto ad.
 - **Huuto Search API** — Auctions and buy-now ads on huuto.net.
 
-Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
+Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
@@ -297,11 +297,11 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 
 ## Practical use cases
 
-- **Price monitoring** — Track prices, promotions and availability over time to react to competitors.
-- **Assortment & catalog tracking** — Follow new products, delisted items and category changes.
-- **Competitor analysis** — Benchmark ranges, brands and positioning across retailers.
-- **Product research** — Spot best-sellers and trends from search results.
-- **Catalog enrichment** — Pull titles, images and attributes into your PIM or marketplace listings.
+- **Listing monitoring** — Get alerted when new ads matching your criteria are published.
+- **Price benchmarks** — Compute market prices per model, category or location.
+- **Sourcing** — Find stock, vehicles, parts or equipment faster than manual browsing.
+- **Market analytics** — Measure supply, turnover and pricing trends over time.
+- **Data products** — Feed valuation models and dashboards with structured listings.
 
 ## Why Piloterr?
 
@@ -359,12 +359,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
-- [Jobs Scraper API](https://github.com/piloterr/jobs-scraper)
-- [About You Scraper API](https://github.com/piloterr/aboutyou-scraper)
-- [Action Scraper API](https://github.com/piloterr/action-scraper)
-- [Adidas Scraper API](https://github.com/piloterr/adidas-scraper)
-- [Aeromotors Scraper API](https://github.com/piloterr/aeromotors-scraper)
-- [Aldi Scraper API](https://github.com/piloterr/aldi-scraper)
+- [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
+- [Bland Scraper API](https://github.com/piloterr/bland-scraper)
+- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
+- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
+- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
