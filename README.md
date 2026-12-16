@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Huuto Ad API](#huuto-ad-api) | `/v2/huuto/ad` | 1 | One Huuto ad. query is the full /kohteet/ URL from search. |
-| [Huuto Search API](#huuto-search-api) | `/v2/huuto/search` | 1 | Auctions and buy-now ads on huuto.net. query is a keyword such as kirja, or a full search URL. page starts at 1. |
+| [Huuto Ad API](#huuto-ad-api) | `/v2/huuto/ad` | 100 | One Huuto ad. query is the full /kohteet/ URL from search. |
+| [Huuto Search API](#huuto-search-api) | `/v2/huuto/search` | 100 | Auctions and buy-now ads on huuto.net. query is a keyword such as kirja, or a full search URL. page starts at 1. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 One Huuto ad. query is the full /kohteet/ URL from search.
 
-`GET | POST https://api.piloterr.com/v2/huuto/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/huuto/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -156,7 +156,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Auctions and buy-now ads on huuto.net. query is a keyword such as kirja, or a full search URL. page starts at 1.
 
-`GET | POST https://api.piloterr.com/v2/huuto/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/huuto/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -323,7 +323,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/huuto/ad` **1**, `/v2/huuto/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/huuto/ad` **100**, `/v2/huuto/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Huuto API return?
 
