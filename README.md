@@ -359,12 +359,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
-- [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
+- [Autovit Scraper API](https://github.com/piloterr/autovit-scraper)
+- [Bazoš Scraper API](https://github.com/piloterr/bazos-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
